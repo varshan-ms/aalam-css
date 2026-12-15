@@ -2,7 +2,7 @@
   "name": "aalam-css",
   "description": "aalam-css is a scss based css library for user interface.",
   "private": false,
-  "version": "0.0.6",
+  "version": "0.0.7",
   "keywords": [
     "aalam-css",
     "aalam cascading style sheet"
@@ -12,7 +12,10 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "https://github.com/aalamdev"
+    "url": "git+https://github.com/aalamdev/aalam-css.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aalamdev/aalam-css/issues"
   },
   "scripts": {
     "dev": "vite",
